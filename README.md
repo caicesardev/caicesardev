@@ -15,6 +15,4 @@ My main side project is [Teselia](https://teselia.caicesardev.com), a set of sma
 - [uncode-builder-abilities](https://github.com/caicesardev/uncode-builder-abilities): a WordPress plugin that lets an AI agent edit WPBakery and Uncode pages through MCP. It uses the real builder elements and checks every edit against the live builder before saving anything.
 - Older Python and C# desktop tools (PyDownload, Notepy, CSV to Access). I wrote them while learning and leave them up as they are.
 
-At work I build hotel booking engines and WordPress sites.
-
 [caicesardev.com](https://caicesardev.com) · caicesardev@gmail.com
