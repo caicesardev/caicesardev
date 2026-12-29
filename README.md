@@ -18,6 +18,10 @@ My main side project is [Teselia](https://teselia.caicesardev.com), a set of sma
 ### Also here
 
 - [uncode-builder-abilities](https://github.com/caicesardev/uncode-builder-abilities): a WordPress plugin that lets an AI agent edit WPBakery and Uncode pages through MCP. It uses the real builder elements and checks every edit against the live builder before saving anything.
-- Older Python and C# desktop tools (PyDownload, Notepy, CSV to Access). I wrote them while learning and leave them up as they are.
+- Desktop apps in Python and Qt. I wrote the first versions while learning and came back to rework them in 2026:
+  - [GUIDownloader](https://github.com/caicesardev/GUIDownloader): paste a YouTube link, pick a format, and a cat stretches until the download is done.
+  - [PyDownload](https://github.com/caicesardev/PyDownload): the bigger sibling, with a built-in browser and a download queue.
+  - [Notepy](https://github.com/caicesardev/Notepy): a notepad with tabs and a live Markdown preview.
+- [CSVToAccessGUI](https://github.com/caicesardev/CSVToAccessGUI): loads a CSV file into a Microsoft Access table. It's from 2022 and I've left it as it was.
 
 [caicesardev.com](https://caicesardev.com) · caicesardev@gmail.com
